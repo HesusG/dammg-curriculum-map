@@ -49,3 +49,24 @@ Replace `index.html` with a curriculum map page. Static HTML/CSS/JS only, no bui
 - No trackers or external scripts besides Google Fonts (optional).
 - Git commits are not possible in your sandbox; leave changes in the working tree.
 - Report what you built and how you checked it.
+
+## Round 2: "How this course was built" (English)
+
+The full course site and all materials (slides, notebooks, worksheets) are in **Spanish**; the
+students were Spanish speakers. The map page must say this clearly and must not imply the
+materials themselves are in English. Add a section near the top, English by default (with the
+Spanish version under the existing EN/ES toggle):
+
+**How I build a course like this**
+- I write the content: session plans, notes, derivations, examples and the MiBici data story.
+- An AI coding agent helps me turn my notes into **Slidev** slide decks and **Colab notebooks**
+  (labs, in-class worksheets, homework, demos), plus the interactive widgets, all generated from
+  one source folder, so a change in my notes updates the slides, PDFs and notebooks together.
+- I review every slide and notebook, run the notebooks, and teach from them. The agent speeds up
+  the production; the pedagogical decisions (sequence, examples, what is graded) are mine.
+- A short pipeline diagram in HTML/CSS (no images): My notes & content -> AI coding agent ->
+  Slidev slides / Colab notebooks / widgets -> course site (GitHub Pages) -> students.
+- A line: "Course materials are in Spanish. This page is an English overview."
+
+Label each link column in the map as "(Spanish)" where the target is Spanish material.
+Keep everything else as it is. Edit in place. Report what you changed.
